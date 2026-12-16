@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "id": "jssupportticket",
+  "title": "JS Support Ticket",
+  "joomla": [
+    "6"
+  ],
+  "prebuild": true,
+  "configuration": {
+    "siteName": "Desk Lab",
+    "initialPath": "/administrator/index.php?option=com_jssupportticket&view=jssupportticket&layout=controlpanel",
+    "template": {
+      "element": "cassiopeia",
+      "params": {
+        "siteTitle": "Desk Lab",
+        "siteDescription": "Support for the workshop community"
+      }
+    },
+    "menus": [
+      {
+        "key": "desk",
+        "title": "Support desk",
+        "alias": "home",
+        "component": "com_jssupportticket",
+        "view": "jssupportticket",
+        "query": {
+          "c": "jssupportticket",
+          "layout": "controlpanel"
+        },
+        "home": true
+      },
+      {
+        "key": "tickets",
+        "title": "My Tickets",
+        "alias": "my-tickets",
+        "component": "com_jssupportticket",
+        "view": "ticket",
+        "query": {
+          "c": "ticket",
+          "layout": "mytickets"
+        },
+        "access": 2
+      },
+      {
+        "key": "submit",
+        "title": "Submit Ticket",
+        "alias": "submit-ticket",
+        "component": "com_jssupportticket",
+        "view": "ticket",
+        "query": {
+          "c": "ticket",
+          "layout": "formticket"
+        },
+        "access": 2
+      }
+    ],
+    "extensions": [
+      {
+        "url": "https://joomsky.com/download/jssupportticket_jm/jssupportticket_jm.zip",
+        "sha256": "534a9bebd32b96c3b03ef0c436d4debcf7f7a5e98816041c5fa91eddb9e83c5f"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/leading-playground/jssupportticket/main/site/installer/desklab-1.0.0.zip",
+        "sha256": "11724045f6bbbab078c799e33d6039e8798b9a0f72569645ab8f68cb4f307dfb"
+      }
+    ],
+    "startupCommands": [
+      [
+        "config:set",
+        "shared_session=1"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "brand": {
+    "name": "Desk Lab",
+    "title": "Desk Lab (JS Support Ticket demo)",
+    "productLabel": "DESK LAB",
+    "footer": {
+      "company": "Desk Lab",
+      "credit": "Independent JS Support Ticket demo",
+      "url": "https://github.com/leading-playground/jssupportticket/tree/main/site#readme"
+    },
+    "description": "Explore customer requests, priorities and replies with JS Support Ticket.",
+    "logo": "assets/logo.png",
+    "favicon": "assets/logo.png",
+    "colors": {
+      "dark": {
+        "header-start": "#14234A",
+        "header-end": "#203E84",
+        "focus": "#92E6FF"
+      },
+      "light": {
+        "header-start": "#EDF4FF",
+        "header-end": "#E8E9FF",
+        "focus": "#234592"
+      }
+    }
+  },
+  "features": {
+    "launchMedia": false,
+    "deployments": false,
+    "editor": false,
+    "database": false,
+    "settings": false,
+    "repositoryLinks": false,
+    "guides": false,
+    "backups": false,
+    "upload": false,
+    "download": false,
+    "credentials": false,
+    "share": false,
+    "mail": false,
+    "phpVersion": false,
+    "joomlaVersion": false,
+    "phpSettings": false
+  },
+  "defaults": {
+    "phpVersion": "8.4",
+    "immediate": true,
+    "toolbarReset": true
+  }
+}

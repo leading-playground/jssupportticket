@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "default": "jssupportticket",
+  "deploys": [
+    {
+      "id": "jssupportticket",
+      "title": "JS Support Ticket",
+      "joomla": [
+        "6"
+      ],
+      "file": "./jssupportticket.json"
+    }
+  ]
+}
