@@ -51,6 +51,16 @@ final class Files_DeskLabInstallerScript
                 ];
                 $db->insertObject('#__js_ticket_tickets', $ticket, 'id');
             }
+
+            // JS Support Ticket supplies its own navigation and sign-out link.
+            // Keep Joomla’s original routes in the footer and the login form for guests.
+            $db->setQuery("UPDATE #__modules SET `position` = 'footer'
+                WHERE client_id = 0 AND module = 'mod_menu' AND `position` = 'sidebar-right'")->execute();
+            $db->setQuery("UPDATE #__modules SET `position` = 'bottom-a',
+                access = (SELECT id FROM #__viewlevels WHERE title = 'Guest' LIMIT 1)
+                WHERE client_id = 0 AND module = 'mod_login' AND `position` = 'sidebar-right'")->execute();
+            $db->setQuery("UPDATE #__modules SET published = 0
+                WHERE client_id = 0 AND module = 'mod_breadcrumbs' AND `position` = 'breadcrumbs'")->execute();
             $db->transactionCommit();
         } catch (Throwable $error) {
             $db->transactionRollback();

@@ -13,7 +13,7 @@
       "element": "cassiopeia",
       "params": {
         "siteTitle": "Desk Lab",
-        "siteDescription": "Support for the workshop community"
+        "siteDescription": "Get help with classes, recordings and certificates."
       }
     },
     "menus": [
@@ -60,8 +60,8 @@
         "sha256": "534a9bebd32b96c3b03ef0c436d4debcf7f7a5e98816041c5fa91eddb9e83c5f"
       },
       {
-        "url": "https://raw.githubusercontent.com/leading-playground/jssupportticket/main/site/installer/desklab-1.0.0.zip",
-        "sha256": "11724045f6bbbab078c799e33d6039e8798b9a0f72569645ab8f68cb4f307dfb"
+        "url": "https://raw.githubusercontent.com/leading-playground/jssupportticket/main/site/installer/desklab-1.1.0.zip",
+        "sha256": "7ffdf4d918035acbdd60294ae09a19e9f34a092fa5d2e0620d44430092c3f067"
       }
     ],
     "startupCommands": [

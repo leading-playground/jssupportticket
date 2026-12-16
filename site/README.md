@@ -10,6 +10,8 @@ Desk Lab is an independent, browser-based help desk demo. Use fictional details 
 
 The [deployment recipe](deploys/jssupportticket.json) installs [JS Support Ticket 1.3.1](https://joomsky.com/download/jssupportticket_jm/jssupportticket_jm.zip) followed by a [small sample installer](installer/script.php). It assigns three fictional requests in the Support department to the initial Joomla administrator. Joomla’s standard `config:set shared_session=1` command lets Site and Admin use the same login within this local demo.
 
+The installer also adds [Cassiopeia styles](installer/user.css) for the workshop support portal. JS Support Ticket provides the main navigation. The original Joomla menu remains in the footer, the Login Form appears for guests and the duplicate breadcrumbs are unpublished.
+
 The [site profile](playground.json) starts immediately and places the reset button beside Admin. The [theme](theme.css) shows Joomla’s animated loader. The header logo comes from the JS Support Ticket package.
 
 Run `bash site/installer/build.sh` with Info-ZIP to rebuild the sample installer. Update the SHA-256 in the recipe after changes. The vendor URL can change contents between releases. Verify the vendor ZIP, department and priority IDs before updating its checksum.

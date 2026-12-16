@@ -1,0 +1,100 @@
+/* Desk Lab · Cassiopeia. The component keeps its own links, forms and status colours. */
+body.site {
+  --desk-width: 74rem;
+  --desk-blue: #3348bd;
+  background: #f4f6fc;
+}
+.site .container-header {
+  background: white;
+  border-bottom: 1px solid #dbe1ef;
+  box-shadow: none;
+}
+.site .container-header .grid-child {
+  max-width: calc(var(--desk-width) + 2rem);
+  padding: 1.15rem 1rem;
+}
+.site .container-header .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+.site .container-header .brand-logo {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  color: #162550;
+  font: 800 1.55rem/1.2 system-ui, sans-serif;
+  letter-spacing: -.04em;
+  text-decoration: none;
+}
+.site .brand-logo::before {
+  content: "";
+  width: 2.85rem;
+  aspect-ratio: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%233348bd'/%3E%3Cpath d='M10 24a13 13 0 0 1 26 0v4q0 6-6 6h-6l-8 5v-6q-6-2-6-9Z' fill='%23fff'/%3E%3Cpath d='M17 21h12m-12 5h7' stroke='%233348bd' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='35' cy='13' r='5.5' fill='%2352e7cc' stroke='%233348bd' stroke-width='2'/%3E%3C/svg%3E") center / contain;
+}
+.site .container-header .site-description {
+  border-inline-start: 1px solid #dbe1ef;
+  padding-inline-start: 1.25rem;
+  color: #495a78;
+  font-size: .96rem;
+}
+.site .site-grid { width: min(100%, calc(var(--desk-width) + 2rem)); margin-inline: auto; }
+.site .container-footer { background: #192952; }
+.site .container-footer .grid-child { max-width: var(--desk-width); padding: 1.25rem 1rem; }
+.site .container-footer .mod-menu { flex-flow: row wrap; gap: 1.5rem; }
+.site .container-bottom-a { justify-content: center; }
+
+#top #jsst-site {
+  --jsst-top-menu-bg: var(--desk-blue);
+  --jsst-page-surface: transparent;
+  --jsst-shadow-md: 0 4px 14px #17265409;
+  padding: 0;
+}
+#top #jsst-site #jsst-header { padding: 0; background: transparent; box-shadow: none; }
+#top #jsst-site .js-cp-menu-link {
+  background: white;
+  border-color: #d9e0ee;
+  color: #36466a;
+}
+#top #jsst-site .js-cp-menu-link:is(.selected, :hover) { color: white; background: var(--desk-blue); }
+#top #jsst-site .jsst-cp-hero { min-height: 0; padding: 1.4rem; gap: 1rem; }
+#top #jsst-site .jsst-cp-hero p { font-size: .95rem; font-weight: 500; }
+#top #jsst-site .jsst-cp-ticket-title { color: #263eb0; }
+#top #jsst-site .jsst-cp-panel-head { flex-wrap: wrap; }
+
+@media (min-width: 62rem) {
+  #top #jsst-site .jsst-cp-modern {
+    display: grid;
+    grid-template-columns: minmax(18rem, 1fr) minmax(0, 2fr);
+    gap: 1rem;
+    align-items: start;
+  }
+  #top #jsst-site .jsst-cp-modern > section { margin: 0; }
+  #top #jsst-site :is(.jsst-cp-hero, .jsst-cp-stats) { grid-column: 1 / -1; }
+  #top #jsst-site .jsst-cp-stat {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    min-height: 0;
+    border-radius: 1rem;
+  }
+  #top #jsst-site .jsst-cp-stat strong { margin: 0; }
+  #top #jsst-site .jsst-cp-stat-bar { grid-column: 1 / -1; height: 4px; }
+  #top #jsst-site .jsst-cp-actions-section { grid-column: 1; }
+  #top #jsst-site .jsst-cp-latest-section { grid-column: 2; grid-row: 3 / span 2; }
+  #top #jsst-site .jsst-cp-latest-grid { padding: 0; }
+  #top #jsst-site .jsst-cp-latest-tickets { border: 0; box-shadow: none; }
+  #top #jsst-site .jsst-cp-latest-section > .jsst-cp-section-head {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}
+@media (max-width: 42rem) {
+  .site .container-header .navbar-brand { flex-direction: column; align-items: start; gap: .5rem; }
+  .site .container-header .site-description { border: 0; padding: 0; font-size: .9rem; }
+  #top #jsst-site .jsst-cp-latest-grid { padding: .5rem; }
+  #top #jsst-site .jsst-cp-ticket-list { padding: .65rem; }
+}

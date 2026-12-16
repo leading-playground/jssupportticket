@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="file" method="upgrade">
   <name>Desk Lab sample tickets</name>
-  <version>1.0.0</version>
+  <version>1.1.0</version>
   <description>Add three support requests to a clean Playground deployment.</description>
   <scriptfile>script.php</scriptfile>
-  <fileset/>
+  <fileset>
+    <files target="media/templates/site/cassiopeia/css">
+      <filename>user.css</filename>
+    </files>
+  </fileset>
 </extension>
