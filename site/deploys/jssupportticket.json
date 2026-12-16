@@ -56,11 +56,11 @@
     ],
     "extensions": [
       {
-        "url": "https://joomsky.com/download/jssupportticket_jm/jssupportticket_jm.zip",
+        "url": "https://raw.githubusercontent.com/leading-playground/jssupportticket/c52d4609507eb257e527f6d57da063a05e948659/site/packages/534a9bebd32b96c3b03ef0c436d4debcf7f7a5e98816041c5fa91eddb9e83c5f.zip",
         "sha256": "534a9bebd32b96c3b03ef0c436d4debcf7f7a5e98816041c5fa91eddb9e83c5f"
       },
       {
-        "url": "https://raw.githubusercontent.com/leading-playground/jssupportticket/main/site/installer/desklab-1.1.0.zip",
+        "url": "https://raw.githubusercontent.com/leading-playground/jssupportticket/ea887082d4edbd2b619c9d86b5e8b2744b668d55/site/installer/desklab-1.1.0.zip",
         "sha256": "7ffdf4d918035acbdd60294ae09a19e9f34a092fa5d2e0620d44430092c3f067"
       }
     ],
