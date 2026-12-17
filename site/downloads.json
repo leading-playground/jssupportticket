@@ -1,0 +1,12 @@
+{
+  "placement": "both",
+  "extensions": [
+    {
+      "deploy": "jssupportticket",
+      "index": 0,
+      "name": "JS Support Ticket",
+      "url": "https://joomsky.com/download/jssupportticket_jm/jssupportticket_jm.zip",
+      "sha256": "534a9bebd32b96c3b03ef0c436d4debcf7f7a5e98816041c5fa91eddb9e83c5f"
+    }
+  ]
+}
